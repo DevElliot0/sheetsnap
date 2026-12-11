@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SheetSnap 1099 – Receipt scanner and mileage tracker for gig drivers</title>
+  <meta name="description" content="Scan receipts offline, log your miles and kilometres, and see your estimated net profit per hour. Syncs to your own Google Sheets.">
+  <meta name="theme-color" content="#121B22">
+  <meta property="og:title" content="SheetSnap 1099 – Know what you really keep after every shift">
+  <meta property="og:description" content="Scan receipts, log miles and estimate your net profit per hour. Your data stays in your own Google Drive.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fuentes/Outfit-VF.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-titulo-en="SheetSnap 1099 – Receipt scanner and mileage tracker for gig drivers" data-titulo-es="SheetSnap 1099 – Escáner de recibos y registro de millas para conductores">
+  <a class="saltar" href="#principal" data-i="saltar">Skip to content</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <a href="index.html" class="logo-enlace" aria-label="SheetSnap">
+        <img src="assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="150" height="43">
+      </a>
+      <nav class="menu" aria-label="Main">
+        <a href="#como-funciona" data-i="nav_como">How it works</a>
+        <a href="#funciones" data-i="nav_func">Features</a>
+        <a href="#privacidad" data-i="nav_priv">Your data</a>
+        <a href="#precio" data-i="nav_precio">Pricing</a>
+      </nav>
+      <div class="cabecera-acciones">
+        <div class="selector-idioma" role="group" aria-label="Language">
+          <button type="button" class="btn-idioma" data-idioma="en" aria-pressed="true">EN</button>
+          <button type="button" class="btn-idioma" data-idioma="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="principal">
+    <section class="heroe">
+      <div class="contenedor heroe-rejilla">
+        <div class="heroe-texto">
+          <h1 data-i="h1">Know what you really keep after every shift.</h1>
+          <p class="heroe-sub" data-i="h1_sub">Scan receipts, log your miles and see your estimated net profit per hour. Built for rideshare, delivery and gig drivers in the US and Canada.</p>
+          <div class="heroe-acciones">
+            <a class="btn btn-primario btn-play" href="#" id="btnPlay">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+              <span data-i="btn_play">Get it on Google Play</span>
+            </a>
+            <a class="btn btn-fantasma" href="#como-funciona" data-i="btn_ver">See how it works</a>
+          </div>
+          <p class="heroe-nota" data-i="nota_prueba">17-day free trial. Subscription required afterwards; cancel anytime in Google Play.</p>
+        </div>
+
+        <div class="telefono" aria-labelledby="tituloDemo">
+          <div class="telefono-marco">
+            <div class="telefono-pantalla">
+              <p class="demo-titulo" id="tituloDemo" data-i="demo_titulo">Today's shift</p>
+              <div class="demo-resultado" aria-live="polite">
+                <span class="demo-etiqueta" data-i="demo_neto_hora">Estimated net per hour</span>
+                <output class="demo-cifra" id="cifraHora">$0.00</output>
+                <span class="demo-detalle"><span data-i="demo_neto_total">Net for the shift</span> <output id="cifraNeto">$0.00</output></span>
+              </div>
+              <form class="demo-campos" id="formDemo" onsubmit="return false">
+                <label class="campo">
+                  <span data-i="campo_ingreso">Gross income</span>
+                  <input type="number" id="campIngreso" value="186" min="0" step="0.01" inputmode="decimal">
+                </label>
+                <label class="campo">
+                  <span data-i="campo_horas">Hours worked</span>
+                  <input type="number" id="campHoras" value="8.5" min="0.5" step="0.5" inputmode="decimal">
+                </label>
+                <label class="campo">
+                  <span data-i="campo_millas">Miles driven</span>
+                  <input type="number" id="campMillas" value="142" min="0" step="1" inputmode="decimal">
+                </label>
+                <label class="campo">
+                  <span data-i="campo_gastos">Receipts (gas, tolls)</span>
+                  <input type="number" id="campGastos" value="24" min="0" step="0.01" inputmode="decimal">
+                </label>
+                <label class="campo campo-ancho">
+                  <span data-i="campo_tarifa">Rate per mile (editable)</span>
+                  <input type="number" id="campTarifa" value="0.70" min="0" step="0.01" inputmode="decimal">
+                </label>
+              </form>
+              <p class="demo-aviso" data-i="demo_aviso">Illustrative example with sample numbers. The app also includes estimated vehicle depreciation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-claro" id="como-funciona">
+      <div class="contenedor">
+        <h2 class="titulo-seccion" data-i="como_titulo">Three taps between the pump and the spreadsheet.</h2>
+        <ol class="ruta">
+          <li class="paso">
+            <div class="paso-texto">
+              <h3 data-i="paso1_t">Snap the receipt</h3>
+              <p data-i="paso1_p">Point the camera at a gas, parking, toll or maintenance receipt. Text recognition runs on your phone, with or without signal. SheetSnap reads the merchant, total and date; you review and save.</p>
+            </div>
+            <div class="paso-visual" aria-hidden="true">
+              <div class="recibo">
+                <span class="esquina esq-a"></span><span class="esquina esq-b"></span><span class="esquina esq-c"></span><span class="esquina esq-d"></span>
+                <div class="recibo-papel">
+                  <i></i><i></i><i class="corta"></i><i></i><i class="corta"></i>
+                </div>
+                <div class="recibo-campos">
+                  <span><small data-i="rec_comercio">Merchant</small> Fuel Stop</span>
+                  <span><small data-i="rec_total">Total</small> $24.00</span>
+                  <span><small data-i="rec_fecha">Date</small> 10/12</span>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="paso">
+            <div class="paso-texto">
+              <h3 data-i="paso2_t">Log the miles at shift end</h3>
+              <p data-i="paso2_p">Enter your driving distance once per shift. SheetSnap estimates your vehicle deduction with the IRS standard mileage rate in the US, or CRA allowance rates in Canada, in miles or kilometres.</p>
+            </div>
+            <div class="paso-visual" aria-hidden="true">
+              <div class="odometro">
+                <span class="odometro-cifra">142</span>
+                <span class="odometro-unidad" data-i="odo_unidad">miles</span>
+              </div>
+            </div>
+          </li>
+          <li class="paso">
+            <div class="paso-texto">
+              <h3 data-i="paso3_t">Sync to your Google Sheet</h3>
+              <p data-i="paso3_p">One tap sends your shifts and expenses to a spreadsheet in your own Google Drive. SheetSnap can only touch the files it creates, so the rest of your Drive stays private.</p>
+            </div>
+            <div class="paso-visual" aria-hidden="true">
+              <div class="hoja">
+                <div class="hoja-fila hoja-cab"><span data-i="hoja_fecha">Date</span><span data-i="hoja_tipo">Type</span><span data-i="hoja_monto">Amount</span></div>
+                <div class="hoja-fila"><span>10/12</span><span data-i="hoja_turno">Shift</span><span>$186.00</span></div>
+                <div class="hoja-fila"><span>10/12</span><span data-i="hoja_gasolina">Fuel</span><span>$24.00</span></div>
+                <div class="hoja-fila"><span>10/12</span><span data-i="hoja_millas">Miles</span><span>142</span></div>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <p class="nota-pie" data-i="nota_sintetico">Sample data shown for illustration.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="funciones">
+      <div class="contenedor rejilla-funciones">
+        <div class="funciones-encabezado">
+          <h2 class="titulo-seccion" data-i="func_titulo">Fast on purpose. Not another accounting app.</h2>
+          <p data-i="func_sub">Every mile and every receipt matters. SheetSnap does the few things a gig driver needs, in seconds.</p>
+        </div>
+        <ul class="lista-funciones">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8"/></svg>
+            <div><h3 data-i="f1_t">Offline receipt scanner</h3><p data-i="f1_p">Works without a signal. Photos are processed in memory on your device and never saved by the app.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 10 3M17 21 14 3M12 5v2M12 11v2M12 17v2"/></svg>
+            <div><h3 data-i="f2_t">Quick mileage log</h3><p data-i="f2_p">Miles for the US, kilometres for Canada. Rates are editable so you can match what your accountant uses.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>
+            <div><h3 data-i="f3_t">Sync to Google Sheets</h3><p data-i="f3_p">Your shifts and expenses land in a spreadsheet you own, ready for tax season or your own formulas.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>
+            <div><h3 data-i="f4_t">Estimated net profit per hour</h3><p data-i="f4_p">Income minus expenses and estimated vehicle depreciation, divided by the hours you worked.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion-oscura" id="privacidad">
+      <div class="contenedor rejilla-privacidad">
+        <div>
+          <h2 class="titulo-seccion" data-i="priv_titulo">Your numbers stay yours.</h2>
+          <p class="priv-lead" data-i="priv_lead">We run no servers and receive none of your data. Everything lives on your phone and in your own Google account.</p>
+          <a class="enlace-flecha" href="privacidad.html" data-i="priv_enlace">Read the full privacy policy</a>
+        </div>
+        <ul class="priv-lista">
+          <li data-i="priv1">Text recognition runs on your device with Google ML Kit.</li>
+          <li data-i="priv2">Access limited to the files SheetSnap creates in Google Drive.</li>
+          <li data-i="priv3">No ads, no analytics SDKs, no location tracking.</li>
+          <li data-i="priv4">Revoke access or delete your sheet whenever you want.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion seccion-claro" id="precio">
+      <div class="contenedor precio">
+        <h2 class="titulo-seccion" data-i="precio_titulo">Try it for 17 days, free.</h2>
+        <p data-i="precio_p">After the trial, a subscription is required. It renews automatically and you can cancel at any time in Google Play. Cancelling never deletes your data.</p>
+        <a class="btn btn-oscuro btn-play" href="#" id="btnPlayFinal">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
+          <span data-i="btn_play">Get it on Google Play</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <img src="assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="130" height="37">
+      <p class="pie-legal" data-i="pie_legal">SheetSnap provides estimates only and is not tax, legal or accounting advice. Confirm your deductions with a tax professional. SheetSnap is not affiliated with, endorsed by or sponsored by any rideshare or delivery company, the IRS or the Canada Revenue Agency.</p>
+      <nav class="pie-enlaces" aria-label="Footer">
+        <a href="privacidad.html" data-i="pie_priv">Privacy policy</a>
+        <a href="mailto:eliudalatorre.cap@gmail.com" data-i="pie_contacto">Contact</a>
+      </nav>
+      <p class="pie-copia">© 2026 Eliud Alatorre</p>
+    </div>
+  </footer>
+
+  <script src="js/idiomas.js"></script>
+  <script src="js/principal.js"></script>
+</body>
+</html>
