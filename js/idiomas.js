@@ -60,7 +60,9 @@ const TEXTOS_ES = {
   pie_legal: "SheetSnap ofrece solo estimaciones y no es asesoría fiscal, legal ni contable. Confirma tus deducciones con un profesional de impuestos. SheetSnap no está afiliada, respaldada ni patrocinada por ninguna empresa de rideshare o reparto, el IRS ni la Agencia de Ingresos de Canadá.",
   pie_priv: "Política de privacidad",
   pie_contacto: "Contacto",
+  pie_terminos: "Condiciones del servicio",
   legal_indice: "En esta página",
+  aviso_idioma_terminos: "Estas condiciones se publican en inglés, que es la versión legalmente vinculante.",
   aviso_idioma: "Esta política se publica en inglés, que es la versión legalmente vinculante."
 };
 
