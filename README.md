@@ -9,16 +9,19 @@ El sitio es estático (HTML, CSS y JavaScript puro, sin dependencias ni proceso 
 | Archivo | Descripción |
 |---|---|
 | `index.html` | Página principal: presentación y características de la app |
-| `privacidad.html` | Política de privacidad (incluye el uso de datos de Google y el alcance `drive.file`) |
+| `privacidad.html` | Política de privacidad (incluye uso de datos de Google, alcances `drive.file` y `drive.appdata`, y Firebase Crashlytics) |
 | `terminos.html` | Términos de servicio (suscripción, pagos y cancelación vía Google Play) |
 
 ## Características de la app
 
-- **Escáner de recibos sin conexión:** lee comercio, total y fecha con reconocimiento de texto en el dispositivo.
-- **Registro de millas/kilómetros:** estima la deducción vehicular con la tarifa estándar del IRS (EE. UU.) o las tarifas de la CRA (Canadá).
-- **Sincronización con Google Sheets:** envía turnos y gastos a una hoja en tu propio Google Drive; la app solo accede a los archivos que ella crea.
-- **Ganancia neta estimada por hora:** después de gastos y depreciación estimada del vehículo.
-- Prueba gratuita de 17 días; después requiere suscripción mediante Google Play.
+- **Escáner de recibos sin conexión:** lee comercio, total y fecha con reconocimiento de texto en el dispositivo (linterna, enfoque al tocar, edición/eliminación de tickets pendientes y fotos procesadas solo en memoria).
+- **Vehículos y control de renta:** 6 tipos de vehículo (autos y motocicletas de gasolina o eléctricos/PHEV, propios o rentados/arrendados) y seguimiento de pago mensual de renta.
+- **Reglas fiscales de EE. UU. y Canadá:** tarifa estándar editable del IRS (con tramos por fecha) para autos propios en EE. UU.; gastos reales, desgaste estimado y lecturas anuales de odómetro para Canadá, motocicletas y vehículos rentados.
+- **Sincronización con Google Sheets y resumen fiscal:** libros anuales separados por país con pestañas de Turnos, Tickets y Resumen Fiscal (Schedule C en EE. UU. y Formulario T2125 de la CRA en Canadá).
+- **Ganancia neta estimada por hora:** después de gastos deducibles y tarifa IRS, desgaste estimado o abono de renta.
+- **Control de turnos e historial:** inicio/cierre de turnos, historial y cola de sincronización pendiente sin conexión.
+- **Personalización y respaldo:** temas (claro, oscuro, sistema y programado), idiomas (`EN-US`, `EN-CA`, `ES`), formatos regionales y respaldo automático de ajustes principales en `appDataFolder`.
+- Prueba gratuita de 17 días; después requiere suscripción mediante Google Play (con 7 días de gracia sin conexión).
 
 ## Estructura del proyecto
 

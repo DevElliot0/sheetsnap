@@ -54,28 +54,30 @@
       <article class="legal-texto">
         <p class="aviso-idioma" data-i="aviso_idioma" hidden>This policy is published in English, which is the legally binding version.</p>
         <h1>Privacy Policy for SheetSnap</h1>
-        <p class="legal-fechas"><strong>Effective Date:</strong> November 12, 2026<br><strong>Last updated:</strong> December 11, 2026</p>
+        <p class="legal-fechas"><strong>Effective Date:</strong> November 12, 2026<br><strong>Last updated:</strong> December 17, 2026</p>
 
         <p>Eliud Alatorre ("Developer", "we", "us", or "our") built the SheetSnap app as a commercial app. This service is provided by Eliud Alatorre and is intended for use as is. This page informs you about our policies regarding the collection, use, and disclosure of personal information when you use the app.</p>
 
         <h2 id="s1">1. Information We Collect and How We Use It</h2>
         <p>SheetSnap operates with a privacy-first approach. We do not run our own servers and we do not receive your data. The app handles the following information:</p>
         <p><strong>Camera and receipt images (OCR).</strong> SheetSnap needs access to your device's camera to scan receipts. Text recognition is performed entirely on your device using Google ML Kit. Your photos are processed in memory and are not saved by the app, and they are never sent to us.</p>
-        <p><strong>Receipt and shift data.</strong> After you review a scanned receipt, the app stores the details you confirm: merchant name, total amount, date, expense category, and optional notes. You also enter shift information: gross income, hours worked, and distance driven (miles or kilometres). This data is used only to calculate your estimated net profit and to build your spreadsheet.</p>
-        <p><strong>Vehicle and tax settings.</strong> The app stores the settings you choose: your country (United States or Canada), vehicle type, vehicle value and estimated resale value (when requested), annual odometer readings, and the mileage or allowance rates you set.</p>
-        <p><strong>Google account information.</strong> To connect your Google account, the app requests your basic Google profile (display name and profile photo), your email address, and the <code>https://www.googleapis.com/auth/drive.file</code> scope through Google Sign-In. The app uses your name, profile photo, and email only to display which account is linked inside the app, and caches them locally on your device so they remain visible offline. The <code>drive.file</code> scope lets the app create, read, and write only the folder and spreadsheets that SheetSnap creates in your Google Drive. We cannot access any other file in your Google Drive.</p>
+        <p><strong>Receipt and shift data.</strong> After you review a scanned receipt, the app stores the details you confirm: merchant name, total amount, date, expense category, and optional notes. You also enter shift information: start and end date and time, gross income, hours worked, distance driven (miles or kilometres), and an optional rental payment deduction per shift. This data is used only to calculate your estimated net profit and to build your spreadsheet.</p>
+        <p><strong>Vehicle, tax, and app settings.</strong> The app stores the settings you choose: your country (United States or Canada), vehicle type (owned or rented/leased car or motorcycle, gas or electric/PHEV), vehicle value, estimated resale value, and remaining useful life (when requested), monthly rental/lease payment (for rented vehicles), annual odometer readings, any editable mileage rates and date ranges you set, and display preferences (visual theme, scheduled theme hours, app language, and regional number, date, and time formats).</p>
+        <p><strong>Google account information.</strong> To connect your Google account, the app requests your basic Google profile (display name and profile photo), your email address, and the <code>https://www.googleapis.com/auth/drive.file</code> and <code>https://www.googleapis.com/auth/drive.appdata</code> scopes through Google Sign-In. The app uses your name, profile photo, and email only to display which account is linked inside the app, and caches them locally on your device so they remain visible offline. The <code>drive.file</code> scope lets the app create, read, and write only the folder and spreadsheets that SheetSnap creates in your Google Drive. The <code>drive.appdata</code> scope lets the app store and read only its own hidden configuration file (<code>config_app.json</code>) in your Drive's private app data folder so select app settings (country, regional formats, and scheduled theme hours) can be backed up and restored; visual theme and app language remain stored locally. We cannot access any other file in your Google Drive.</p>
         <p><strong>Subscription data.</strong> Subscriptions are processed by Google Play Billing. We do not collect, process, or store your payment card details. The app keeps a local record of your subscription status on your device so it can validate access, including a short grace period when you are offline.</p>
-        <p><strong>Information we do not collect.</strong> SheetSnap does not collect your location, contacts, microphone audio, or advertising identifiers, and it does not include analytics or advertising SDKs.</p>
+        <p><strong>Crash and diagnostic data.</strong> In release versions, SheetSnap uses Firebase Crashlytics (a service provided by Google) to collect crash reports, non-fatal error logs, device and operating system metadata, crash-installation identifiers, and limited technical app state (such as active screen, selected country and vehicle type, theme, language, and whether sign-in, subscription, or network connectivity is active). This information is used solely to diagnose errors and improve app stability. It does not include receipt images, receipt text, financial amounts, or your name or email address.</p>
+        <p><strong>Information we do not collect.</strong> SheetSnap does not collect your location, contacts, microphone audio, or advertising identifiers, and it does not include advertising or behavioral analytics SDKs.</p>
 
         <h2 id="s2">2. Where Your Data Is Stored</h2>
         <ul>
           <li><strong>On your device:</strong> your current shift, shifts and receipts waiting to be synced, your settings, and your subscription status are stored locally in the app's private storage.</li>
-          <li><strong>In your Google account:</strong> when you tap sync, the app sends your shifts and receipts to a spreadsheet in your own Google Drive over an encrypted (HTTPS) connection. That data belongs to you and is governed by Google's privacy policy.</li>
+          <li><strong>In your Google account:</strong> when you tap sync, the app sends your shifts and receipts to a spreadsheet in your own Google Drive over an encrypted (HTTPS) connection, and may also back up your app configuration (<code>config_app.json</code>) in your Drive's hidden app data folder (<code>appDataFolder</code>). That data belongs to you and is governed by Google's privacy policy.</li>
+          <li><strong>Crash diagnostic services:</strong> crash reports and non-fatal diagnostic logs from release versions are sent over HTTPS to Google's Firebase Crashlytics servers to help us fix technical issues.</li>
           <li><strong>Not on our servers:</strong> we do not store your personal data on servers operated by us.</li>
         </ul>
 
         <h2 id="s3">3. Google API Services User Data Policy</h2>
-        <p>SheetSnap's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We use Google user data only to provide the features you request, such as creating and updating your spreadsheet. We do not use your Google data to serve ads, and we do not sell it or transfer it to third parties.</p>
+        <p>SheetSnap's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We use Google user data only to provide the features you request, such as creating and updating your spreadsheet and syncing your app settings. We do not use your Google data to serve ads, and we do not sell it or transfer it to third parties.</p>
 
         <h2 id="s4">4. Third-Party Services</h2>
         <p>The app uses third-party services that may collect information used to identify you. Please review their privacy policies:</p>
@@ -84,12 +86,14 @@
           <li><a href="https://developers.google.com/ml-kit/terms" rel="noopener">Google ML Kit</a></li>
           <li><a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Billing (Google Play Terms)</a></li>
           <li><a href="https://policies.google.com/privacy" rel="noopener">Google Sheets and Google Drive APIs (Google Privacy Policy)</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Crashlytics (Firebase Privacy and Security)</a></li>
         </ul>
 
         <h2 id="s5">5. Data Retention and Deletion</h2>
         <p>You control your data.</p>
         <ul>
           <li><strong>Spreadsheet data:</strong> delete the SheetSnap folder and spreadsheets from your Google Drive at any time.</li>
+          <li><strong>App configuration backup:</strong> you can delete the hidden configuration file in Google Drive settings under <strong>Manage apps</strong> → <strong>SheetSnap</strong> → <strong>Delete hidden app data</strong>.</li>
           <li><strong>Data on your device:</strong> uninstalling the app removes the data stored locally by SheetSnap.</li>
           <li><strong>Google account access:</strong> you can revoke SheetSnap's access at any time at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</li>
           <li><strong>Subscription:</strong> you can cancel at any time in Google Play. Cancelling does not delete your data.</li>

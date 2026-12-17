@@ -58,7 +58,7 @@
       <article class="legal-texto">
         <p class="aviso-idioma" data-i="aviso_idioma_terminos" hidden>These Terms are published in English, which is the legally binding version.</p>
         <h1>Terms of Service for SheetSnap</h1>
-        <p class="legal-fechas"><strong>Effective Date:</strong> November 12, 2026<br><strong>Last updated:</strong> December 12, 2026</p>
+        <p class="legal-fechas"><strong>Effective Date:</strong> November 12, 2026<br><strong>Last updated:</strong> December 17, 2026</p>
 
         <p>These Terms of Service ("Terms") govern your access to and use of the SheetSnap mobile application ("SheetSnap", "the app", or "the Service"), provided by Eliud Alatorre ("Developer", "we", "us", or "our").</p>
         <p>By downloading, installing, or using SheetSnap, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the app.</p>
@@ -69,10 +69,11 @@
         <h2 id="t2">2. Description of the Service</h2>
         <p>SheetSnap is a productivity and expense-tracking utility designed for independent contractors, self-employed workers, and rideshare or delivery drivers. The app allows you to:</p>
         <ul>
-          <li>Scan receipts using your device's camera with on-device optical character recognition (OCR) powered by Google ML Kit.</li>
-          <li>Log shift details, including gross income, hours worked, expenses, and distance driven (miles or kilometres).</li>
-          <li>View estimated net profit per shift and per hour, including estimated mileage deductions and vehicle depreciation based on editable rates.</li>
-          <li>Sync your shifts and receipts to spreadsheets created by SheetSnap in your own Google Drive account via Google Sheets.</li>
+          <li>Scan receipts using your device's camera with on-device optical character recognition (OCR) powered by Google ML Kit, and review, categorize, edit, or delete pending tickets before syncing.</li>
+          <li>Start and end shifts, adjust shift dates and times, review completed shift history, and log gross income, hours worked, distance driven (miles or kilometres), and optional rental payment deductions.</li>
+          <li>Configure your country (United States or Canada) and vehicle type (owned or rented/leased cars and motorcycles, gas or electric/PHEV), including editable mileage rates, estimated vehicle wear, monthly rental payments, and annual odometer readings.</li>
+          <li>View estimated net profit per shift and per hour based on applicable expenses, IRS mileage rates (for eligible US owned cars), estimated vehicle wear, or rental deductions.</li>
+          <li>Sync your shifts and receipts to annual spreadsheets created by SheetSnap in your own Google Drive account via Google Sheets (including a Tax Summary tab structured around US Schedule C or Canada CRA Form T2125), and back up select app settings to Drive's hidden app data folder.</li>
         </ul>
         <p>We may update, modify, improve, or discontinue features of the app at any time to maintain compatibility, security, or service quality.</p>
 
@@ -80,7 +81,7 @@
         <p>SheetSnap provides estimates for informational and personal record-keeping purposes only. <strong>SheetSnap does not provide tax, legal, financial, or accounting advice.</strong></p>
         <ul>
           <li><strong>OCR accuracy:</strong> Receipt scanning is automated and may misread merchant names, dates, totals, or other text. You are solely responsible for reviewing, verifying, and correcting all extracted data before saving or syncing it.</li>
-          <li><strong>Rates and calculations:</strong> Default mileage or automobile allowance rates (such as IRS standard mileage rates or Canada Revenue Agency rates), vehicle depreciation estimates, and net profit calculations are reference estimates only and may not reflect your specific tax situation or current tax regulations. Rates in the app are editable, and you should confirm all deductions, rates, and reporting requirements with a qualified accountant or tax professional.</li>
+          <li><strong>Rates and calculations:</strong> Default tax rates, caps, and formulas (such as the IRS standard mileage rate for US owned cars, or CRA Form T2125 caps, business-use prorating, and CCA depreciation base rates in Canada), estimated vehicle wear, and net profit calculations are reference estimates only and may not reflect your specific tax situation or current tax regulations. Applicable rates and vehicle values in the app are editable, and you should confirm all deductions, rates, and reporting requirements with a qualified accountant or tax professional.</li>
           <li><strong>Original records:</strong> SheetSnap does not save photos of your receipts. You are solely responsible for keeping original receipts and any supporting documentation required by tax authorities.</li>
           <li><strong>No affiliation:</strong> SheetSnap is not affiliated with, endorsed by, or sponsored by any rideshare or delivery platform, the Internal Revenue Service (IRS), or the Canada Revenue Agency (CRA).</li>
         </ul>
@@ -97,12 +98,12 @@
         </ul>
 
         <h2 id="t5">5. Google Account and Third-Party Services</h2>
-        <p>To sync your data to Google Sheets, you must sign in with a Google account and grant SheetSnap permission to access the <code>https://www.googleapis.com/auth/drive.file</code> scope, which limits access strictly to the folder and spreadsheets created by SheetSnap.</p>
-        <p>SheetSnap relies on third-party services provided by Google, including Google Play Services, Google Play Billing, Google ML Kit, Google Sign-In, Google Drive API, and Google Sheets API. Your use of those services is also subject to Google's own terms and policies. We do not control these third-party services and are not responsible for their availability, outages, API changes, quota limits, or policies.</p>
+        <p>To sync your data to Google Sheets and back up select settings, you must sign in with a Google account and grant SheetSnap permission to access the <code>https://www.googleapis.com/auth/drive.file</code> scope (which limits access strictly to the folder and spreadsheets created by SheetSnap) and the <code>https://www.googleapis.com/auth/drive.appdata</code> scope (which lets the app store and read only its own hidden configuration file, <code>config_app.json</code>, inside your Drive's private app data folder).</p>
+        <p>SheetSnap relies on third-party services provided by Google, including Google Play Services, Google Play Billing, Google ML Kit, Google Sign-In, Google Drive API, Google Sheets API, and Firebase Crashlytics (used in release versions for crash and non-fatal diagnostic reporting). Your use of those services is also subject to Google's own terms and policies. We do not control these third-party services and are not responsible for their availability, outages, API changes, quota limits, or policies.</p>
 
         <h2 id="t6">6. Your Data and Backups</h2>
         <p>You retain full ownership of all data you enter into SheetSnap and all spreadsheets created in your Google Drive.</p>
-        <p>Because SheetSnap does not operate Developer-hosted servers, any shifts, receipts, or settings stored locally on your device that have not been synced to Google Drive may be permanently lost if you uninstall the app, clear app data, reset your device, or lose your device. You are responsible for syncing your records regularly and maintaining your own backups.</p>
+        <p>Because SheetSnap does not operate Developer-hosted servers, any shifts, receipts, or local-only settings (such as visual theme and app language) stored on your device that have not been synced to Google Drive may be permanently lost if you uninstall the app, clear app data, reset your device, or lose your device. You are responsible for syncing your records regularly and maintaining your own backups.</p>
         <p>Our handling of information is described in our <a href="privacidad.html">Privacy Policy</a>, which is incorporated into these Terms by reference.</p>
 
         <h2 id="t7">7. License and Acceptable Use</h2>
@@ -135,7 +136,7 @@
         <p>We may update these Terms from time to time. When we do, we will post the updated Terms on this page and update the "Last updated" date at the top. Your continued use of SheetSnap after the updated Terms take effect constitutes your acceptance of the changes. If you do not agree to the updated Terms, you must stop using the app and cancel your subscription.</p>
 
         <h2 id="t13">13. Governing Law</h2>
-        <p>These Terms are governed by and construed in accordance with the laws of <strong><mark>[Jurisdiction]</mark></strong>, without regard to its conflict-of-law principles. Nothing in these Terms limits any mandatory consumer protection rights you may have under the laws of your country, state, or province of residence.</p>
+        <p>These Terms are governed by and construed in accordance with the laws of <strong>the State of Tamaulipas, Mexico</strong>, without regard to its conflict-of-law principles. Nothing in these Terms limits any mandatory consumer protection rights you may have under the laws of your country, state, or province of residence.</p>
 
         <h2 id="t14">14. Severability and Entire Agreement</h2>
         <p>If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions will remain in full force and effect. These Terms, together with our <a href="privacidad.html">Privacy Policy</a>, constitute the entire agreement between you and Eliud Alatorre regarding your use of SheetSnap.</p>

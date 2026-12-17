@@ -77,15 +77,15 @@
                   <input type="number" id="campMillas" value="142" min="0" step="1" inputmode="decimal">
                 </label>
                 <label class="campo">
-                  <span data-i="campo_gastos">Receipts (gas, tolls)</span>
-                  <input type="number" id="campGastos" value="24" min="0" step="0.01" inputmode="decimal">
+                  <span data-i="campo_gastos">Parking &amp; tolls</span>
+                  <input type="number" id="campGastos" value="12" min="0" step="0.01" inputmode="decimal">
                 </label>
                 <label class="campo campo-ancho">
-                  <span data-i="campo_tarifa">Rate per mile (editable)</span>
-                  <input type="number" id="campTarifa" value="0.70" min="0" step="0.01" inputmode="decimal">
+                  <span data-i="campo_tarifa">IRS rate per mile (editable)</span>
+                  <input type="number" id="campTarifa" value="0.725" min="0" step="0.005" inputmode="decimal">
                 </label>
               </form>
-              <p class="demo-aviso" data-i="demo_aviso">Illustrative example with sample numbers. The app also includes estimated vehicle depreciation.</p>
+              <p class="demo-aviso" data-i="demo_aviso">Illustrative example for a US owned car using the IRS rate (fuel, maintenance and insurance are already covered by the rate). Motorcycles, rentals and Canada use actual expenses instead.</p>
             </div>
           </div>
         </div>
@@ -99,7 +99,7 @@
           <li class="paso">
             <div class="paso-texto">
               <h3 data-i="paso1_t">Snap the receipt</h3>
-              <p data-i="paso1_p">Point the camera at a gas, parking, toll or maintenance receipt. Text recognition runs on your phone, with or without signal. SheetSnap reads the merchant, total and date; you review and save.</p>
+              <p data-i="paso1_p">Point the camera at a fuel, EV charging, parking, toll, insurance or maintenance receipt. Text recognition runs on your phone, with or without signal. SheetSnap reads the merchant, total and date; you review, categorize and save.</p>
             </div>
             <div class="paso-visual" aria-hidden="true">
               <div class="recibo">
@@ -118,7 +118,7 @@
           <li class="paso">
             <div class="paso-texto">
               <h3 data-i="paso2_t">Log the miles at shift end</h3>
-              <p data-i="paso2_p">Enter your driving distance once per shift. SheetSnap estimates your vehicle deduction with the IRS standard mileage rate in the US, or CRA allowance rates in Canada, in miles or kilometres.</p>
+              <p data-i="paso2_p">Enter your driving distance once per shift. In the US, owned cars use the editable IRS standard mileage rate, while motorcycles and rentals use actual expenses plus wear or rent. In Canada, SheetSnap tracks actual expenses, estimated wear and CRA Form T2125 rules in kilometres.</p>
             </div>
             <div class="paso-visual" aria-hidden="true">
               <div class="odometro">
@@ -130,7 +130,7 @@
           <li class="paso">
             <div class="paso-texto">
               <h3 data-i="paso3_t">Sync to your Google Sheet</h3>
-              <p data-i="paso3_p">One tap sends your shifts and expenses to a spreadsheet in your own Google Drive. SheetSnap can only touch the files it creates, so the rest of your Drive stays private.</p>
+              <p data-i="paso3_p">One tap sends your shifts and receipts to an annual spreadsheet in your own Google Drive, with a dedicated Tax Summary tab. SheetSnap only accesses the files it creates plus its hidden settings backup, so the rest of your Drive stays private.</p>
             </div>
             <div class="paso-visual" aria-hidden="true">
               <div class="hoja">
@@ -150,24 +150,36 @@
       <div class="contenedor rejilla-funciones">
         <div class="funciones-encabezado">
           <h2 class="titulo-seccion" data-i="func_titulo">Fast on purpose. Not another accounting app.</h2>
-          <p data-i="func_sub">Every mile and every receipt matters. SheetSnap does the few things a gig driver needs, in seconds.</p>
+          <p data-i="func_sub">Every mile and every receipt matters. SheetSnap does what a gig driver actually needs, in seconds.</p>
         </div>
         <ul class="lista-funciones">
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8"/></svg>
-            <div><h3 data-i="f1_t">Offline receipt scanner</h3><p data-i="f1_p">Works without a signal. Photos are processed in memory on your device and never saved by the app.</p></div>
+            <div><h3 data-i="f1_t">Offline receipt scanner</h3><p data-i="f1_p">Works without a signal, with flashlight and tap-to-focus. Photos are processed in memory and never saved. Categorize fuel or charging, maintenance, insurance, parking, tolls and other, and edit or delete pending tickets before syncing.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H3v-5l2-5h11l3 5v5h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg>
+            <div><h3 data-i="f2_t">Vehicles &amp; rental tracking</h3><p data-i="f2_p">Choose from 6 vehicle types: gas or EV/PHEV cars and motorcycles, owned or rented/leased. For rented vehicles, set your monthly payment and deduct your daily share on every shift while tracking the remaining balance.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 10 3M17 21 14 3M12 5v2M12 11v2M12 17v2"/></svg>
-            <div><h3 data-i="f2_t">Quick mileage log</h3><p data-i="f2_p">Miles for the US, kilometres for Canada. Rates are editable so you can match what your accountant uses.</p></div>
+            <div><h3 data-i="f3_t">US &amp; Canada tax rules</h3><p data-i="f3_p">Miles for the US, kilometres for Canada. Edit the IRS mileage rate and add date ranges when rates change mid-year. For Canada, motorcycles and rentals, track actual expenses, customizable vehicle wear and annual odometer readings for business-use percentage.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>
-            <div><h3 data-i="f3_t">Sync to Google Sheets</h3><p data-i="f3_p">Your shifts and expenses land in a spreadsheet you own, ready for tax season or your own formulas.</p></div>
+            <div><h3 data-i="f4_t">Google Sheets &amp; tax summaries</h3><p data-i="f4_p">Creates separate annual spreadsheets per country in your own Drive, with tabs for Shifts, Tickets and a Tax Summary built around US Schedule C or Canada CRA Form T2125 (Chart A, Area A CCA and 2026 caps).</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>
-            <div><h3 data-i="f4_t">Estimated net profit per hour</h3><p data-i="f4_p">Income minus expenses and estimated vehicle depreciation, divided by the hours you worked.</p></div>
+            <div><h3 data-i="f5_t">Estimated net profit per hour</h3><p data-i="f5_p">See your shift net profit and hourly rate in real time after deductible expenses and IRS mileage, estimated vehicle wear or your rental payment.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><h3 data-i="f6_t">Shift workflow &amp; history</h3><p data-i="f6_p">Start and end shifts, adjust start or end times, and review your completed shift history. Keep logging offline with a pending-sync queue that uploads when you reconnect.</p></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+            <div><h3 data-i="f7_t">Themes, languages &amp; backup</h3><p data-i="f7_p">Light, dark, system and scheduled themes for night shifts. Available in English (US), English (Canada) and Spanish, with custom number, date and time formats. Select settings back up automatically to Drive's hidden app folder.</p></div>
           </li>
         </ul>
       </div>
@@ -177,14 +189,14 @@
       <div class="contenedor rejilla-privacidad">
         <div>
           <h2 class="titulo-seccion" data-i="priv_titulo">Your numbers stay yours.</h2>
-          <p class="priv-lead" data-i="priv_lead">We run no servers and receive none of your data. Everything lives on your phone and in your own Google account.</p>
+          <p class="priv-lead" data-i="priv_lead">We run no servers of our own and never sell your data. Your shifts and receipts live on your phone and in your own Google account.</p>
           <a class="enlace-flecha" href="privacidad.html" data-i="priv_enlace">Read the full privacy policy</a>
         </div>
         <ul class="priv-lista">
           <li data-i="priv1">Text recognition runs on your device with Google ML Kit.</li>
-          <li data-i="priv2">Access limited to the files SheetSnap creates in Google Drive.</li>
-          <li data-i="priv3">No ads, no analytics SDKs, no location tracking.</li>
-          <li data-i="priv4">Revoke access or delete your sheet whenever you want.</li>
+          <li data-i="priv2">Access limited to the files SheetSnap creates in Google Drive and its hidden settings backup.</li>
+          <li data-i="priv3">No ads, no behavioral analytics, no location tracking. Release builds send crash reports via Firebase Crashlytics with no financial data or receipt text.</li>
+          <li data-i="priv4">Revoke access, delete hidden app data or remove your sheet whenever you want.</li>
         </ul>
       </div>
     </section>
