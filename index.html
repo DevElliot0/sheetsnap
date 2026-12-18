@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SheetSnap 1099 – Receipt scanner and mileage tracker for gig drivers</title>
-  <meta name="description" content="Scan receipts offline, log your miles and kilometres, and see your estimated net profit per hour. Syncs to your own Google Sheets.">
+  <meta name="description" content="Scan receipts offline, log your miles and kilometers, and see your estimated net profit per hour. Syncs to your own Google Sheets.">
   <meta name="theme-color" content="#121B22">
   <meta property="og:title" content="SheetSnap 1099 – Know what you really keep after every shift">
   <meta property="og:description" content="Scan receipts, log miles and estimate your net profit per hour. Your data stays in your own Google Drive.">
+  <meta property="og:image" content="https://sheetsnap.github.io/assets/img/og-image.png">
   <meta property="og:type" content="website">
   <meta name="google-site-verification" content="5tj6JnlAsdLIdW41jc4EHOux4fFbxA-53IYuyTnlrvk" /> <!-- Dev. -->
   <meta name="google-site-verification" content="BKwDxL7-UzLw5H9bavUSx-hHtG21E2oinL2JjdD1yQE" /> <!-- Per. -->
+  <link rel="canonical" href="https://sheetsnap.github.io/">
   <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -87,7 +89,7 @@
                   <input type="number" id="campTarifa" value="0.725" min="0" step="0.005" inputmode="decimal">
                 </label>
               </form>
-              <p class="demo-aviso" data-i="demo_aviso">Illustrative example for a US owned car using the IRS rate (fuel, maintenance and insurance are already covered by the rate). Motorcycles, rentals and Canada use actual expenses instead.</p>
+              <p class="demo-aviso" data-i="demo_aviso">Illustrative example for an owned car in the US using the IRS rate (fuel, maintenance and insurance are already covered by the rate). Motorcycles, rentals and Canada use actual expenses instead.</p>
             </div>
           </div>
         </div>
@@ -120,7 +122,7 @@
           <li class="paso">
             <div class="paso-texto">
               <h3 data-i="paso2_t">Log the miles at shift end</h3>
-              <p data-i="paso2_p">Enter your driving distance once per shift. In the US, owned cars use the editable IRS standard mileage rate, while motorcycles and rentals use actual expenses plus wear or rent. In Canada, SheetSnap tracks actual expenses, estimated wear and CRA Form T2125 rules in kilometres.</p>
+              <p data-i="paso2_p">Enter your driving distance once per shift. In the US, owned cars use the editable IRS standard mileage rate, while motorcycles and rentals use actual expenses plus wear or rent. In Canada, SheetSnap tracks actual expenses, estimated wear and CRA Form T2125 rules in kilometers.</p>
             </div>
             <div class="paso-visual" aria-hidden="true">
               <div class="odometro">
@@ -157,7 +159,7 @@
         <ul class="lista-funciones">
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8"/></svg>
-            <div><h3 data-i="f1_t">Offline receipt scanner</h3><p data-i="f1_p">Works without a signal, with flashlight and tap-to-focus. Photos are processed in memory and never saved. Categorize fuel or charging, maintenance, insurance, parking, tolls and other, and edit or delete pending tickets before syncing.</p></div>
+            <div><h3 data-i="f1_t">Offline receipt scanner</h3><p data-i="f1_p">Works without a signal, with flashlight and tap-to-focus. Photos are processed in memory and never saved. Categorize fuel or charging, maintenance, insurance, parking, tolls and other, and edit or delete pending receipts before syncing.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H3v-5l2-5h11l3 5v5h-2"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg>
@@ -165,7 +167,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 10 3M17 21 14 3M12 5v2M12 11v2M12 17v2"/></svg>
-            <div><h3 data-i="f3_t">US &amp; Canada tax rules</h3><p data-i="f3_p">Miles for the US, kilometres for Canada. Edit the IRS mileage rate and add date ranges when rates change mid-year. For Canada, motorcycles and rentals, track actual expenses, customizable vehicle wear and annual odometer readings for business-use percentage.</p></div>
+            <div><h3 data-i="f3_t">US &amp; Canada tax rules</h3><p data-i="f3_p">Miles for the US, kilometers for Canada. Edit the IRS mileage rate and add date ranges when rates change mid-year. For Canada, motorcycles and rentals, track actual expenses, customizable vehicle wear and annual odometer readings for business-use percentage.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>
@@ -206,7 +208,7 @@
     <section class="seccion seccion-claro" id="precio">
       <div class="contenedor precio">
         <h2 class="titulo-seccion" data-i="precio_titulo">Try it for 17 days, free.</h2>
-        <p data-i="precio_p">After the trial, a subscription is required. It renews automatically and you can cancel at any time in Google Play. Cancelling never deletes your data.</p>
+        <p data-i="precio_p">After the trial, a subscription is required. It renews automatically and you can cancel at any time in Google Play. Canceling never deletes your data.</p>
         <a class="btn btn-oscuro btn-play" href="#" id="btnPlayFinal">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
           <span data-i="btn_play">Get it on Google Play</span>
@@ -220,7 +222,7 @@
       <img src="assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="130" height="37">
       <p class="pie-legal" data-i="pie_legal">SheetSnap provides estimates only and is not tax, legal or accounting advice. Confirm your deductions with a tax professional. SheetSnap is not affiliated with, endorsed by or sponsored by any rideshare or delivery company, the IRS or the Canada Revenue Agency.</p>
       <nav class="pie-enlaces" aria-label="Footer">
-        <a href="privacidad.html" data-i="pie_priv">Privacy policy</a>
+        <a href="privacidad.html" data-i="pie_priv">Privacy Policy</a>
         <a href="terminos.html" data-i="pie_terminos">Terms of Service</a>
         <a href="mailto:eliudalatorre.cap@gmail.com" data-i="pie_contacto">Contact</a>
       </nav>
