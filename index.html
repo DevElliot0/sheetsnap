@@ -3,33 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SheetSnap 1099 – Receipt scanner and mileage tracker for gig drivers</title>
+  <title>SheetSnap – Receipt scanner and mileage tracker for gig drivers</title>
   <meta name="description" content="Scan receipts offline, log your miles and kilometers, and see your estimated net profit per hour. Syncs to your own Google Sheets.">
   <meta name="theme-color" content="#121B22">
-  <meta property="og:title" content="SheetSnap 1099 – Know what you really keep after every shift">
+  <meta property="og:title" content="SheetSnap – Know what you really keep after every shift">
   <meta property="og:description" content="Scan receipts, log miles and estimate your net profit per hour. Your data stays in your own Google Drive.">
   <meta property="og:image" content="https://sheetsnap.github.io/assets/img/og-image.png">
   <meta property="og:type" content="website">
   <meta name="google-site-verification" content="5tj6JnlAsdLIdW41jc4EHOux4fFbxA-53IYuyTnlrvk" /> <!-- Dev. -->
   <meta name="google-site-verification" content="BKwDxL7-UzLw5H9bavUSx-hHtG21E2oinL2JjdD1yQE" /> <!-- Per. -->
   <link rel="canonical" href="https://sheetsnap.github.io/">
-  <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/fuentes/Outfit-VF.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fuentes/Outfit-VF.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/css/estilos.css">
 </head>
-<body data-titulo-en="SheetSnap 1099 – Receipt scanner and mileage tracker for gig drivers" data-titulo-es="SheetSnap 1099 – Escáner de recibos y registro de millas para conductores">
+<body data-titulo-en="SheetSnap – Receipt scanner and mileage tracker for gig drivers" data-titulo-es="SheetSnap – Escáner de recibos y registro de millas para conductores">
   <a class="saltar" href="#principal" data-i="saltar">Skip to content</a>
 
   <header class="cabecera">
     <div class="contenedor cabecera-interior">
-      <a href="index.html" class="logo-enlace" aria-label="SheetSnap">
-        <img src="assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="150" height="43">
+      <a href="/" class="logo-enlace" aria-label="SheetSnap">
+        <img src="/assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="150" height="43">
       </a>
       <nav class="menu" aria-label="Main">
         <a href="#como-funciona" data-i="nav_como">How it works</a>
         <a href="#funciones" data-i="nav_func">Features</a>
+        <a href="#paises" data-i="nav_paises">Countries</a>
         <a href="#privacidad" data-i="nav_priv">Your data</a>
         <a href="#precio" data-i="nav_precio">Pricing</a>
       </nav>
@@ -46,10 +47,11 @@
     <section class="heroe">
       <div class="contenedor heroe-rejilla">
         <div class="heroe-texto">
-          <h1 data-i="h1">Know what you really keep after every shift.</h1>
-          <p class="heroe-sub" data-i="h1_sub">Scan receipts, log your miles and see your estimated net profit per hour. Built for rideshare, delivery and gig drivers in the US and Canada.</p>
+          <h1 class="heroe-marca">SheetSnap</h1>
+          <h2 class="heroe-lema" data-i="lema">Know what you really keep after every shift.</h2>
+          <p class="heroe-sub" data-i="h1_sub">Scan receipts, log your miles and see your estimated net profit per hour. Built for rideshare, delivery and gig drivers, wherever you drive.</p>
           <div class="heroe-acciones">
-            <a class="btn btn-primario btn-play" href="#" id="btnPlay">
+            <a class="btn btn-primario btn-play" href="#precio" id="btnPlay">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
               <span data-i="btn_play">Get it on Google Play</span>
             </a>
@@ -85,11 +87,11 @@
                   <input type="number" id="campGastos" value="12" min="0" step="0.01" inputmode="decimal">
                 </label>
                 <label class="campo campo-ancho">
-                  <span data-i="campo_tarifa">IRS rate per mile (editable)</span>
+                  <span data-i="campo_tarifa">Mileage rate per mile (editable)</span>
                   <input type="number" id="campTarifa" value="0.725" min="0" step="0.005" inputmode="decimal">
                 </label>
               </form>
-              <p class="demo-aviso" data-i="demo_aviso">Illustrative example for an owned car in the US using the IRS rate (fuel, maintenance and insurance are already covered by the rate). Motorcycles, rentals and Canada use actual expenses instead.</p>
+              <p class="demo-aviso" data-i="demo_aviso">Illustrative example with sample numbers and a standard mileage rate. Rules vary by country and vehicle type: some use actual expenses plus estimated vehicle wear or rent instead.</p>
             </div>
           </div>
         </div>
@@ -122,7 +124,7 @@
           <li class="paso">
             <div class="paso-texto">
               <h3 data-i="paso2_t">Log the miles at shift end</h3>
-              <p data-i="paso2_p">Enter your driving distance once per shift. In the US, owned cars use the editable IRS standard mileage rate, while motorcycles and rentals use actual expenses plus wear or rent. In Canada, SheetSnap tracks actual expenses, estimated wear and CRA Form T2125 rules in kilometers.</p>
+              <p data-i="paso2_p">Enter your driving distance once per shift, in miles or kilometers. SheetSnap applies the rules of your country: a standard mileage rate where it applies, or actual expenses plus estimated vehicle wear or rent for motorcycles, rentals and other cases.</p>
             </div>
             <div class="paso-visual" aria-hidden="true">
               <div class="odometro">
@@ -167,7 +169,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21 10 3M17 21 14 3M12 5v2M12 11v2M12 17v2"/></svg>
-            <div><h3 data-i="f3_t">US &amp; Canada tax rules</h3><p data-i="f3_p">Miles for the US, kilometers for Canada. Edit the IRS mileage rate and add date ranges when rates change mid-year. For Canada, motorcycles and rentals, track actual expenses, customizable vehicle wear and annual odometer readings for business-use percentage.</p></div>
+            <div><h3 data-i="f3_t">Country-specific tax rules</h3><p data-i="f3_p">Miles or kilometers, depending on your country. Edit the standard mileage rate and add date ranges when rates change mid-year. For actual-expense cases, track customizable vehicle wear and annual odometer readings for business-use percentage.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg>
@@ -175,7 +177,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>
-            <div><h3 data-i="f5_t">Estimated net profit per hour</h3><p data-i="f5_p">See your shift net profit and hourly rate in real time after deductible expenses and IRS mileage, estimated vehicle wear or your rental payment.</p></div>
+            <div><h3 data-i="f5_t">Estimated net profit per hour</h3><p data-i="f5_p">See your shift net profit and hourly rate in real time after deductible expenses and mileage, estimated vehicle wear or your rental payment.</p></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -189,12 +191,39 @@
       </div>
     </section>
 
+    <section class="seccion seccion-claro" id="paises">
+      <div class="contenedor">
+        <h2 class="titulo-seccion" data-i="pais_titulo">Vehicle wear estimates, country by country.</h2>
+        <p class="paises-sub" data-i="pais_sub">SheetSnap estimates vehicle wear using the rules of each supported country. More countries are on the way.</p>
+        <ol class="paises">
+          <li class="pais pais-activo">
+            <span class="pais-sello" aria-hidden="true">US</span>
+            <h3 data-i="pais_us">United States</h3>
+            <span class="pais-estado" data-i="pais_disponible">Available</span>
+            <p data-i="pais_us_p">Miles. Standard mileage rate for owned cars, or actual expenses plus estimated wear. Tax summary for Schedule C.</p>
+          </li>
+          <li class="pais pais-activo">
+            <span class="pais-sello" aria-hidden="true">CA</span>
+            <h3 data-i="pais_ca">Canada</h3>
+            <span class="pais-estado" data-i="pais_disponible">Available</span>
+            <p data-i="pais_ca_p">Kilometers. Actual expenses and estimated wear, with a tax summary for CRA Form T2125.</p>
+          </li>
+          <li class="pais pais-pronto">
+            <span class="pais-sello" aria-hidden="true">MX</span>
+            <h3 data-i="pais_mx">Mexico</h3>
+            <span class="pais-estado" data-i="pais_pronto">Coming soon</span>
+            <p data-i="pais_mx_p">We are working on support for vehicle wear estimates in Mexico.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <section class="seccion seccion-oscura" id="privacidad">
       <div class="contenedor rejilla-privacidad">
         <div>
           <h2 class="titulo-seccion" data-i="priv_titulo">Your numbers stay yours.</h2>
           <p class="priv-lead" data-i="priv_lead">We run no servers of our own and never sell your data. Your shifts and receipts live on your phone and in your own Google account.</p>
-          <a class="enlace-flecha" href="privacidad.html" data-i="priv_enlace">Read the full privacy policy</a>
+          <a class="enlace-flecha" href="/privacidad" data-i="priv_enlace">Read the full privacy policy</a>
         </div>
         <ul class="priv-lista">
           <li data-i="priv1">Text recognition runs on your device with Google ML Kit.</li>
@@ -209,7 +238,7 @@
       <div class="contenedor precio">
         <h2 class="titulo-seccion" data-i="precio_titulo">Try it for 17 days, free.</h2>
         <p data-i="precio_p">After the trial, a subscription is required. It renews automatically and you can cancel at any time in Google Play. Canceling never deletes your data.</p>
-        <a class="btn btn-oscuro btn-play" href="#" id="btnPlayFinal">
+        <a class="btn btn-oscuro btn-play" href="#precio" id="btnPlayFinal">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>
           <span data-i="btn_play">Get it on Google Play</span>
         </a>
@@ -219,18 +248,18 @@
 
   <footer class="pie">
     <div class="contenedor pie-interior">
-      <img src="assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="130" height="37">
-      <p class="pie-legal" data-i="pie_legal">SheetSnap provides estimates only and is not tax, legal or accounting advice. Confirm your deductions with a tax professional. SheetSnap is not affiliated with, endorsed by or sponsored by any rideshare or delivery company, the IRS or the Canada Revenue Agency.</p>
+      <img src="/assets/img/sheetsnap-horizontal-oscuro.svg" alt="SheetSnap" width="130" height="37">
+      <p class="pie-legal" data-i="pie_legal">SheetSnap provides estimates only and is not tax, legal or accounting advice. Confirm your deductions with a tax professional. SheetSnap is not affiliated with, endorsed by or sponsored by any rideshare or delivery company or any tax authority.</p>
       <nav class="pie-enlaces" aria-label="Footer">
-        <a href="privacidad.html" data-i="pie_priv">Privacy Policy</a>
-        <a href="terminos.html" data-i="pie_terminos">Terms of Service</a>
+        <a href="/privacidad" data-i="pie_priv">Privacy Policy</a>
+        <a href="/terminos" data-i="pie_terminos">Terms of Service</a>
         <a href="mailto:eliudalatorre.cap@gmail.com" data-i="pie_contacto">Contact</a>
       </nav>
       <p class="pie-copia">© 2026 Eliud Alatorre</p>
     </div>
   </footer>
 
-  <script src="js/idiomas.js"></script>
-  <script src="js/principal.js"></script>
+  <script src="/js/idiomas.js"></script>
+  <script src="/js/principal.js"></script>
 </body>
 </html>

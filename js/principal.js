@@ -62,17 +62,19 @@ function cambiarIdioma(idioma) {
   aplicarIdioma(idioma);
 }
 
+const ENLACE_PRECIO = "#precio";
+
 //Configura los botones de Google Play según haya enlace o no
 function actualizarBotonesPlay() {
   document.querySelectorAll(".btn-play").forEach(function (btn) {
     const etiqueta = btn.querySelector("span");
+    btn.classList.remove("proximamente");
+    btn.removeAttribute("aria-disabled");
     if (URL_PLAY) {
       btn.href = URL_PLAY;
       return;
     }
-    btn.classList.add("proximamente");
-    btn.removeAttribute("href");
-    btn.setAttribute("aria-disabled", "true");
+    btn.href = ENLACE_PRECIO;
     etiqueta.textContent = idiomaActual === IDIOMA_ALT ? TEXTOS_ES.btn_play_pronto : "Coming soon on Google Play";
   });
 }
